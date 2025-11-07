@@ -1,0 +1,62 @@
+/* ========== BMW DASHBOARD STYLES ========== */
+
+body {
+    background: #0b0c10;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Header */
+.main-header {
+    font-size: 2.5rem;
+    font-weight: bold;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    background: linear-gradient(135deg, #0d47a1 0%, #1976d2 100%);
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 0 20px rgba(28, 105, 212, 0.5);
+}
+
+/* Sidebar */
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0d1117, #0b0c10);
+    color: #fff;
+}
+
+/* Widgets and metrics */
+.stMetric {
+    background-color: rgba(28, 105, 212, 0.2);
+    padding: 12px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+/* Tabs */
+.stTabs [role="tablist"] {
+    justify-content: center;
+    border-bottom: 1px solid #1C69D4;
+}
+.stTabs [role="tab"] {
+    color: #a9d6ff;
+    font-weight: 600;
+}
+.stTabs [aria-selected="true"] {
+    color: #00D4FF !important;
+    border-bottom: 3px solid #00D4FF !important;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: #aaa;
+    margin-top: 20px;
+    font-size: 0.9rem;
+}
+
+/* DataFrame and plots */
+[data-testid="stDataFrame"] {
+    border-radius: 10px;
+    background: rgba(255,255,255,0.05);
+}
